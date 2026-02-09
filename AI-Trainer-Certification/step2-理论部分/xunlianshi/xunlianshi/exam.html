@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>考试模式 - AI训练师考试系统</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/exam.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav>
+        <a href="index.html" class="back-btn" id="exit-exam">← 退出考试</a>
+        <h1>考试模式</h1>
+        <div class="timer" id="timer">
+          <span class="timer-label">剩余时间：</span>
+          <span class="timer-value" id="timer-value">90:00</span>
+        </div>
+      </nav>
+    </header>
+
+    <div class="exam-container">
+      <!-- Question Palette (Answer Card) -->
+      <aside class="question-palette">
+        <h3>答题卡</h3>
+        <div class="palette-grid" id="palette">
+          <!-- Question status indicators will be inserted here -->
+        </div>
+        <div class="palette-legend">
+          <span class="legend-item">
+            <span class="status-dot unanswered"></span> 未答
+          </span>
+          <span class="legend-item">
+            <span class="status-dot answered"></span> 已答
+          </span>
+          <span class="legend-item">
+            <span class="status-dot current"></span> 当前
+          </span>
+        </div>
+      </aside>
+
+      <!-- Main Question Area -->
+      <main class="exam-question-area">
+        <div class="exam-question-card">
+          <div class="exam-question-header">
+            <span class="question-type" id="q-type">判断题</span>
+            <span class="question-number" id="q-number">第 1 题</span>
+            <span class="question-score" id="q-score">0.5分</span>
+          </div>
+
+          <div class="exam-question-content" id="q-content">
+            <!-- Question text -->
+          </div>
+
+          <div class="exam-options-container" id="options">
+            <!-- Options -->
+          </div>
+
+          <div class="exam-navigation-buttons">
+            <button id="prev-btn">上一题</button>
+            <button id="next-btn">下一题</button>
+            <button id="submit-exam-btn" class="btn-success">交卷</button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Results Modal -->
+  <div id="results-modal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <h2>考试结果</h2>
+      <div id="results-summary">
+        <!-- Results will be inserted here -->
+      </div>
+      <div id="results-details" style="display: none;">
+        <!-- Detailed review will be inserted here -->
+      </div>
+      <div class="modal-actions">
+        <button id="review-btn">查看详情</button>
+        <button id="retake-btn" class="btn-primary">重新考试</button>
+        <button id="home-btn">返回首页</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/utils/storage.js"></script>
+  <script src="js/utils/timer.js"></script>
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/exam.js"></script>
+  <script src="js/results.js"></script>
+</body>
+</html>

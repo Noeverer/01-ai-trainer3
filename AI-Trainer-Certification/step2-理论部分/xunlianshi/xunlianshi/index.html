@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI训练师考试系统</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI训练师考试系统</h1>
+      <p class="subtitle">人工智能训练师3级理论考试练习平台</p>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <h1>欢迎使用AI训练师考试系统</h1>
+        <p class="subtitle">通过系统的训练和模拟考试，提升您的考试成绩</p>
+      </section>
+
+      <!-- Mode Selection -->
+      <section class="mode-selection">
+        <div class="mode-card">
+          <h2>📚 训练模式</h2>
+          <p>练习全部题目，实时反馈答题结果</p>
+          <ul>
+            <li>判断题：300题</li>
+            <li>单选题：300题</li>
+            <li>多选题：300题</li>
+            <li>实时判题反馈</li>
+            <li>查看详细解释</li>
+            <li>进度自动保存</li>
+          </ul>
+          <button onclick="location.href='training.html'">开始训练</button>
+        </div>
+
+        <div class="mode-card">
+          <h2>🎯 考试模式</h2>
+          <p>随机抽取题目，模拟真实考试环境</p>
+          <ul>
+            <li>判断题：40题 (0.5分/题)</li>
+            <li>单选题：140题 (0.5分/题)</li>
+            <li>多选题：10题 (1分/题)</li>
+            <li>总分：100分，及格：60分</li>
+            <li>90分钟限时考试</li>
+            <li>详细成绩统计</li>
+          </ul>
+          <button onclick="location.href='exam.html'">开始考试</button>
+        </div>
+      </section>
+
+      <!-- Statistics Section -->
+      <section class="stats-section">
+        <h3>题库统计</h3>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number">900</div>
+            <div class="stat-label">总题数</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">300</div>
+            <div class="stat-label">判断题</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">300</div>
+            <div class="stat-label">单选题</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">300</div>
+            <div class="stat-label">多选题</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Information Section -->
+      <section class="info-section">
+        <h4>📖 使用说明</h4>
+        <p><strong>训练模式：</strong></p>
+        <ul>
+          <li>可以练习全部900道题目</li>
+          <li>支持按题型筛选（判断题、单选题、多选题）</li>
+          <li>支持按答题状态筛选（全部、未答、答对、答错）</li>
+          <li>提交答案后立即显示是否正确</li>
+          <li>答错时会显示详细解释</li>
+          <li>进度自动保存到本地，可随时恢复</li>
+        </ul>
+
+        <p><strong>考试模式：</strong></p>
+        <ul>
+          <li>随机从题库中抽取190道题目进行考试</li>
+          <li>包含：40道判断题 + 140道单选题 + 10道多选题</li>
+          <li>总分100分，其中：判断题20分、单选题70分、多选题10分</li>
+          <li>及格线为60分</li>
+          <li>90分钟限时考试，时间到自动交卷</li>
+          <li>考试过程中不显示答题结果，交卷后显示详细成绩</li>
+          <li>可以查看每题的答案、正确答案和解释</li>
+          <li>支持重新考试，每次都会随机抽取新的题目</li>
+        </ul>
+
+        <p><strong>评分规则：</strong></p>
+        <ul>
+          <li>判断题：0.5分/题，共40题，总分20分</li>
+          <li>单选题：0.5分/题，共140题，总分70分</li>
+          <li>多选题：1分/题，共10题，总分10分</li>
+          <li>多选题采用全对得分策略，漏选或错选均不得分</li>
+          <li>总分100分，60分及格</li>
+        </ul>
+
+        <p><strong>数据保存：</strong></p>
+        <ul>
+          <li>所有数据保存在浏览器本地（localStorage）</li>
+          <li>清空浏览器缓存会导致数据丢失</li>
+          <li>建议定期导出成绩记录</li>
+        </ul>
+      </section>
+
+      <!-- Tips Section -->
+      <section class="info-section" style="background-color: #E8F5E9; border-left-color: #4CAF50;">
+        <h4>💡 学习建议</h4>
+        <ul>
+          <li>先使用训练模式熟悉所有题目和知识点</li>
+          <li>针对答错的题目重点复习，理解解释内容</li>
+          <li>多次进行模拟考试，熟悉考试节奏和时间管理</li>
+          <li>在考试模式中，建议先快速浏览所有题目，再逐一作答</li>
+          <li>注意多选题的评分规则，确保完全正确再提交</li>
+          <li>考试前10分钟系统会提醒，合理分配剩余时间</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>AI训练师考试系统 v1.0 | 题库版本：2026-02-04</p>
+      <p>© 2026 All Rights Reserved</p>
+    </footer>
+  </div>
+</body>
+</html>

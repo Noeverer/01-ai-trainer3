@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>训练模式 - AI训练师考试系统</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/training.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav>
+        <a href="index.html" class="back-btn">← 返回首页</a>
+        <h1>训练模式</h1>
+        <div class="progress-info">
+          <span id="current-progress">0/900</span>
+        </div>
+      </nav>
+    </header>
+
+    <div class="training-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="filter-section">
+          <h3>题型筛选</h3>
+          <label>
+            <input type="checkbox" class="type-filter" value="boolean" checked>
+            判断题 (300)
+          </label>
+          <label>
+            <input type="checkbox" class="type-filter" value="single" checked>
+            单选题 (300)
+          </label>
+          <label>
+            <input type="checkbox" class="type-filter" value="multiple" checked>
+            多选题 (300)
+          </label>
+        </div>
+
+        <div class="status-filter">
+          <h3>答题状态</h3>
+          <label>
+            <input type="radio" name="status" value="all" checked>
+            全部
+          </label>
+          <label>
+            <input type="radio" name="status" value="unanswered">
+            未答
+          </label>
+          <label>
+            <input type="radio" name="status" value="correct">
+            答对
+          </label>
+          <label>
+            <input type="radio" name="status" value="incorrect">
+            答错
+          </label>
+        </div>
+
+        <button class="reset-progress" id="reset-btn">重置进度</button>
+      </aside>
+
+      <!-- Main Question Area -->
+      <main class="question-area">
+        <div class="question-card">
+          <div class="question-header">
+            <span class="question-type" id="q-type">判断题</span>
+            <span class="question-number" id="q-number">第 1 题</span>
+          </div>
+
+          <div class="question-content" id="q-content">
+            <!-- Question text will be inserted here -->
+          </div>
+
+          <div class="options-container" id="options">
+            <!-- Options will be inserted here -->
+          </div>
+
+          <div class="feedback-area" id="feedback" style="display: none;">
+            <!-- Feedback will be shown here after answering -->
+          </div>
+
+          <div class="explanation-area" id="explanation" style="display: none;">
+            <!-- Explanation will be shown here if wrong -->
+          </div>
+
+          <div class="navigation-buttons">
+            <button id="prev-btn">上一题</button>
+            <button id="submit-answer-btn" class="btn-primary">提交答案</button>
+            <button id="next-btn">下一题</button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/utils/storage.js"></script>
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/training.js"></script>
+</body>
+</html>
